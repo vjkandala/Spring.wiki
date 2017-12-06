@@ -51,3 +51,14 @@ References : [Logic Big](http://www.logicbig.com/tutorials/spring-framework/spri
 2. Consider scenario where singleton bean contains ProtoTypeBean, Result will be singleton.
 
 References : [logicBig](http://www.logicbig.com/tutorials/spring-framework/spring-core/injecting-singleton-with-prototype-bean/)
+
+3. Resources are loaded via ResourceLoader which is super class of ApplicationContext.
+
+@Autowired
+ResourceLocator resourceLocator;
+resourceLocator.getResource("classpath:filename.txt");
+File file = resource.getFile();
+String s = new String(Files.readAllBytes(file.toPath()));
+System.out.println(s);
+
+References : [Logic big](http://www.logicbig.com/tutorials/spring-framework/spring-core/injecting-resources/)
