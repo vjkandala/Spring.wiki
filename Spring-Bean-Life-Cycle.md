@@ -20,8 +20,13 @@ Some type of events will be triggered.
 ![](https://howtodoinjava.com/wp-content/uploads/Spring-bean-life-cycle.png)
 
 Example :
-public class MyBean implements InitializingBean, DisposableBean,BeanNameAware,ApplicationContextAware,BeanPostProcessor{
-    public void sayHi(){
+
+public class MyBean implements 
+InitializingBean, 
+DisposableBean,
+BeanNameAware,
+ApplicationContextAware,BeanPostProcessor{  
+public void sayHi(){
         System.out.println("Welcome to bean lifeCycle");
     }
 
