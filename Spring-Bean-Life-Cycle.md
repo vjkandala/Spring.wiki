@@ -96,8 +96,26 @@ public class BeanLifeCycle{
         myBean.sayHi();
 
     }
-
 }
+
+OutPut:
+In Bean Name >>getMyBean
+Application context>>>org.springframework.context.annotation.AnnotationConfigApplicationContext@6f2b958e: 
+Post Construct>>>>>>>>>>>
+After Properties Set>>>>>>>>>>>
+My Init method>>>>>>>>>>>
+
+bean postProcessBeforeInitialization>>>>>>>>>>>>>>>>>>
+
+bean postProcessBeforeInitialization>>>>>>>>>>>>>>>>>>
+
+Welcome to bean lifeCycle
+
+Pre Destroy>>>>>>>>>>>>>
+I am in destroy>>>>>>>>>>>>>
+My Destroy method>>>>>>>>>>
+
+
 
 
 [howtodoinjava](https://howtodoinjava.com/spring/spring-core/spring-bean-life-cycle/),[Logic Big](http://www.logicbig.com/tutorials/spring-framework/spring-core/lifecycle-callbacks/)
