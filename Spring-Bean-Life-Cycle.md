@@ -19,7 +19,7 @@ Some type of events will be triggered.
 
 ![](https://howtodoinjava.com/wp-content/uploads/Spring-bean-life-cycle.png)
 
-@Documentation
+Example :
 public class MyBean implements InitializingBean, DisposableBean,BeanNameAware,ApplicationContextAware,BeanPostProcessor{
     public void sayHi(){
         System.out.println("Welcome to bean lifeCycle");
@@ -70,7 +70,6 @@ public class MyBean implements InitializingBean, DisposableBean,BeanNameAware,Ap
     }
 }
 
-@Documentation
 @Configuration
 public class Config {
 
@@ -80,7 +79,6 @@ public class Config {
     }
 }
 
-@Documentation
 public class BeanLifeCycle{
 
     @Autowired
