@@ -8,10 +8,10 @@ Spring Bean factory is main responsible bean life cycle.Life cycle contains call
 
 Life Cycle : 
 
-ContextAware methods(BeanNameAware,ContextConfigurationAware)
-@PostConstruct and @PreDestroy
-Implementing initializingBean and DeposableBean
-init() and destroy() in Bean
+* ContextAware methods(BeanNameAware,ContextConfigurationAware)
+* @PostConstruct and @PreDestroy
+* Implementing initializingBean and DeposableBean
+* init() and destroy() in Bean
 
 What is callback ?
 Some type of events will be triggered.
