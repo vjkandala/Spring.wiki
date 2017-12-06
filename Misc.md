@@ -62,3 +62,13 @@ String s = new String(Files.readAllBytes(file.toPath()));
 System.out.println(s);
 
 References : [Logic big](http://www.logicbig.com/tutorials/spring-framework/spring-core/injecting-resources/)
+
+4. Internalization/Localisation : 
+
+Converting the locale specific during the runtime.
+
+MessageSource (Interface)
+ResourceBundleMessageSoruce (classes) - Delegates to the JDK's Message Resource
+ReloadableResourceBundleMessagesource(classes) - No need to restart the server even though we add properties during runtime.
+
+References : [LogicBig](http://www.logicbig.com/tutorials/spring-framework/spring-core/message-sources/)
