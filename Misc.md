@@ -47,3 +47,7 @@ public class ExampleMain {
     }
 }
 References : [Logic Big](http://www.logicbig.com/tutorials/spring-framework/spring-core/circular-dependencies/)
+
+2. Consider scenario where singleton bean contains ProtoTypeBean, Result will be singleton.
+
+References : [logicBig](http://www.logicbig.com/tutorials/spring-framework/spring-core/injecting-singleton-with-prototype-bean/)
